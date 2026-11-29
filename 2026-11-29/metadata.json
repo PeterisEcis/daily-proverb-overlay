@@ -1,0 +1,77 @@
+{
+  "generator": {
+    "name": "daily-proverb-overlay",
+    "version": "0.1.0"
+  },
+  "date": "2026-11-29",
+  "source": {
+    "file_title": "File:Poplar Sunset Douar Chiker Morocco Nov25 A7CR 09360.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Poplar_Sunset_Douar_Chiker_Morocco_Nov25_A7CR_09360.jpg/1920px-Poplar_Sunset_Douar_Chiker_Morocco_Nov25_A7CR_09360.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "reported_width": 1600,
+    "reported_height": 1067,
+    "mime": "image/jpeg"
+  },
+  "quote": {
+    "text": "The most important thing is not what you know, but who you know.",
+    "author": null,
+    "source": "https://en.wiktionary.org/wiki/it%27s_not_what_you_know_but_whom_you_know",
+    "provider": "wiktionary",
+    "is_placeholder": false,
+    "original_text": "It's not what you know but whom you know",
+    "translations": [
+      {
+        "language": "ja",
+        "text": "重要なのは、何を知っているかではなく、誰を知っているかだ。"
+      },
+      {
+        "language": "sw",
+        "text": "Kinachojalisha si unachokijua, bali ni nani unayemjua."
+      },
+      {
+        "language": "ka",
+        "text": "მთავარი ის კი არ არის, რა იცი, არამედ ის, ვის იცნობ."
+      },
+      {
+        "language": "fi",
+        "text": "Tärkeintä ei ole se, mitä tiedät, vaan se, ketä tunnet."
+      },
+      {
+        "language": "zh-CN",
+        "text": "最重要的不是你懂什么，而是你认识谁。"
+      },
+      {
+        "language": "eu",
+        "text": "Garrantzitsuena ez da zer dakizun, baizik eta nor ezagutzen duzun."
+      },
+      {
+        "language": "mg",
+        "text": "Ny zava-dehibe indrindra dia tsy izay fantatrao, fa izay fantatrao."
+      },
+      {
+        "language": "th",
+        "text": "สิ่งสำคัญที่สุดไม่ใช่ว่าคุณรู้อะไร แต่เป็นคนที่คุณรู้จัก"
+      },
+      {
+        "language": "en",
+        "text": "The most important thing is not what you know, but who you know."
+      }
+    ]
+  },
+  "attribution": {
+    "title": "Poplar Sunset Douar Chiker Morocco Nov25 A7CR 09360",
+    "artist": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information. Please contact me before commercial use. Please do not upload an edited image here without consulting me. I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved. Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
+    "credit": "Own work",
+    "license_short_name": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Poplar_Sunset_Douar_Chiker_Morocco_Nov25_A7CR_09360.jpg",
+    "share_alike": true,
+    "credit_line": "Poplar Suns… · This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information. Please contact me before commercial use. Please do not upload an edited image here without consulting me. I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved. Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract. · CC BY-SA 4.0"
+  },
+  "render": {
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "quote_font_size": 66,
+    "quote_lines": 2,
+    "width": 1920,
+    "height": 1280
+  }
+}
