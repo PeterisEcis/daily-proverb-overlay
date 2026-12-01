@@ -1,0 +1,77 @@
+{
+  "generator": {
+    "name": "daily-proverb-overlay",
+    "version": "0.1.0"
+  },
+  "date": "2026-12-01",
+  "source": {
+    "file_title": "File:Lago del Rey, Alemania, 2019-05-17, DD 53-57 PAN.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Lago_del_Rey%2C_Alemania%2C_2019-05-17%2C_DD_53-57_PAN.jpg/1920px-Lago_del_Rey%2C_Alemania%2C_2019-05-17%2C_DD_53-57_PAN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "reported_width": 1600,
+    "reported_height": 622,
+    "mime": "image/jpeg"
+  },
+  "quote": {
+    "text": "God will help those who help themselves.",
+    "author": null,
+    "source": "https://en.wiktionary.org/wiki/God_helps_them_that_help_themselves",
+    "provider": "wiktionary",
+    "is_placeholder": false,
+    "original_text": "God helps them that help themselves",
+    "translations": [
+      {
+        "language": "ja",
+        "text": "神は自らを助ける者を助ける。"
+      },
+      {
+        "language": "sw",
+        "text": "Mungu huwasaidia wale wanaojisaidia."
+      },
+      {
+        "language": "ka",
+        "text": "ღმერთი ეხმარება მათ, ვინც საკუთარ თავს ეხმარება."
+      },
+      {
+        "language": "fi",
+        "text": "Jumala auttaa niitä, jotka auttavat itseään."
+      },
+      {
+        "language": "zh-CN",
+        "text": "自助者天助。"
+      },
+      {
+        "language": "eu",
+        "text": "Jainkoak bere buruari laguntzen diotenei laguntzen die."
+      },
+      {
+        "language": "mg",
+        "text": "Andriamanitra dia manampy ireo izay manampy ny tenany."
+      },
+      {
+        "language": "th",
+        "text": "พระเจ้าจะทรงช่วยเหลือผู้ที่ช่วยเหลือตนเอง"
+      },
+      {
+        "language": "en",
+        "text": "God will help those who help themselves."
+      }
+    ]
+  },
+  "attribution": {
+    "title": "Lago del Rey, Alemania, 2019-05-17, DD 53-57 PAN",
+    "artist": "Diego Delso",
+    "credit": "Own work",
+    "license_short_name": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Lago_del_Rey,_Alemania,_2019-05-17,_DD_53-57_PAN.jpg",
+    "share_alike": true,
+    "credit_line": "Lago del Rey, Alemania, 2019-05-17, DD 53-57 PAN · Diego Delso · CC BY-SA 4.0"
+  },
+  "render": {
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "quote_font_size": 38,
+    "quote_lines": 1,
+    "width": 1920,
+    "height": 747
+  }
+}
