@@ -1,0 +1,77 @@
+{
+  "generator": {
+    "name": "daily-proverb-overlay",
+    "version": "0.1.0"
+  },
+  "date": "2026-12-02",
+  "source": {
+    "file_title": "File:White-lipped tree frog (Nyctimystes infrafrenatus) Daintree.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/White-lipped_tree_frog_%28Nyctimystes_infrafrenatus%29_Daintree.jpg/1920px-White-lipped_tree_frog_%28Nyctimystes_infrafrenatus%29_Daintree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "reported_width": 1600,
+    "reported_height": 1066,
+    "mime": "image/jpeg"
+  },
+  "quote": {
+    "text": "Power corrupts people, and absolute power corrupts them completely.",
+    "author": null,
+    "source": "https://en.wiktionary.org/wiki/power_corrupts%2C_absolute_power_corrupts_absolutely",
+    "provider": "wiktionary",
+    "is_placeholder": false,
+    "original_text": "Power corrupts, absolute power corrupts absolutely",
+    "translations": [
+      {
+        "language": "ja",
+        "text": "権力は腐敗させる、絶対的な権力は絶対的に腐敗させる"
+      },
+      {
+        "language": "sw",
+        "text": "Nguvu huharibu, nguvu kamili huharibu kabisa."
+      },
+      {
+        "language": "ka",
+        "text": "ძალაუფლება რყვნის, აბსოლუტური ძალაუფლება აბსოლუტურად რყვნის."
+      },
+      {
+        "language": "fi",
+        "text": "Valta turmelee, absoluuttinen valta turmelee ehdottomasti."
+      },
+      {
+        "language": "zh-CN",
+        "text": "权力导致腐败，绝对的权力导致绝对的腐败。"
+      },
+      {
+        "language": "eu",
+        "text": "Botereak usteltzen du, eta botere absolutuak erabat usteltzen du."
+      },
+      {
+        "language": "mg",
+        "text": "Manimba ny fahefana, ary ny fahefana feno dia manimba tanteraka."
+      },
+      {
+        "language": "th",
+        "text": "อำนาจทำให้คนเสื่อมเสีย และอำนาจเบ็ดเสร็จทำให้คนเสื่อมเสียอย่างสิ้นเชิง"
+      },
+      {
+        "language": "en",
+        "text": "Power corrupts people, and absolute power corrupts them completely."
+      }
+    ]
+  },
+  "attribution": {
+    "title": "White-lipped tree frog (Nyctimystes infrafrenatus) Daintree",
+    "artist": "Charles J. Sharp",
+    "credit": "Own work, from Sharp Photography, sharpphotography.co.uk",
+    "license_short_name": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:White-lipped_tree_frog_(Nyctimystes_infrafrenatus)_Daintree.jpg",
+    "share_alike": true,
+    "credit_line": "White-lipped tree frog (Nyctimystes infrafrenatus) Daintree · Charles J. Sharp · CC BY-SA 4.0"
+  },
+  "render": {
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "quote_font_size": 66,
+    "quote_lines": 2,
+    "width": 1920,
+    "height": 1280
+  }
+}
