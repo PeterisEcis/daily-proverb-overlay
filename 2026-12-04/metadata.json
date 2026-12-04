@@ -1,0 +1,77 @@
+{
+  "generator": {
+    "name": "daily-proverb-overlay",
+    "version": "0.1.0"
+  },
+  "date": "2026-12-04",
+  "source": {
+    "file_title": "File:Norderney, Tonnenleger \"Norden\" -- 2025 -- 9137.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Norderney%2C_Tonnenleger_%22Norden%22_--_2025_--_9137.jpg/1920px-Norderney%2C_Tonnenleger_%22Norden%22_--_2025_--_9137.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "reported_width": 1600,
+    "reported_height": 900,
+    "mime": "image/jpeg"
+  },
+  "quote": {
+    "text": "That's completely wrong.",
+    "author": null,
+    "source": "https://en.wiktionary.org/wiki/nothing_could_be_further_from_the_truth",
+    "provider": "wiktionary",
+    "is_placeholder": false,
+    "original_text": "Nothing could be further from the truth",
+    "translations": [
+      {
+        "language": "ja",
+        "text": "それは全くの誤りだ。"
+      },
+      {
+        "language": "sw",
+        "text": "Hilo ni kosa kabisa."
+      },
+      {
+        "language": "ka",
+        "text": "ეს სრულიად არასწორია."
+      },
+      {
+        "language": "fi",
+        "text": "Tämä on täysin väärin."
+      },
+      {
+        "language": "zh-CN",
+        "text": "这是完全错误的。"
+      },
+      {
+        "language": "eu",
+        "text": "Hau guztiz okerra da."
+      },
+      {
+        "language": "mg",
+        "text": "Diso tanteraka izany."
+      },
+      {
+        "language": "th",
+        "text": "นั่นผิดอย่างสิ้นเชิง"
+      },
+      {
+        "language": "en",
+        "text": "That's completely wrong."
+      }
+    ]
+  },
+  "attribution": {
+    "title": "Norderney, Tonnenleger \"Norden\" -- 2025 -- 9137",
+    "artist": "Dietmar Rabich",
+    "credit": "Own work",
+    "license_short_name": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Norderney,_Tonnenleger_%22Norden%22_--_2025_--_9137.jpg",
+    "share_alike": true,
+    "credit_line": "Norderney, Tonnenleger \"Norden\" -- 2025 -- 9137 · Dietmar Rabich · CC BY-SA 4.0"
+  },
+  "render": {
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "quote_font_size": 56,
+    "quote_lines": 1,
+    "width": 1920,
+    "height": 1080
+  }
+}
