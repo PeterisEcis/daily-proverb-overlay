@@ -1,0 +1,77 @@
+{
+  "generator": {
+    "name": "daily-proverb-overlay",
+    "version": "0.1.0"
+  },
+  "date": "2026-12-06",
+  "source": {
+    "file_title": "File:Painted Francolin in Bhigwan August 2025 by Tisha Mukherjee 02.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Painted_Francolin_in_Bhigwan_August_2025_by_Tisha_Mukherjee_02.jpg/1920px-Painted_Francolin_in_Bhigwan_August_2025_by_Tisha_Mukherjee_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "reported_width": 1600,
+    "reported_height": 1067,
+    "mime": "image/jpeg"
+  },
+  "quote": {
+    "text": "If you only have a hammer, everything will look like a nail.",
+    "author": null,
+    "source": "https://en.wiktionary.org/wiki/if_all_you_have_is_a_hammer%2C_everything_looks_like_a_nail",
+    "provider": "wiktionary",
+    "is_placeholder": false,
+    "original_text": "If all you have is a hammer, everything looks like a nail",
+    "translations": [
+      {
+        "language": "ja",
+        "text": "ハンマーしか持っていなければ、すべてが釘に見える"
+      },
+      {
+        "language": "sw",
+        "text": "Kama unacho tu ni nyundo, kila kitu kinaonekana kama msumari."
+      },
+      {
+        "language": "ka",
+        "text": "თუ მხოლოდ ჩაქუჩი გაქვს, ყველაფერი ლურსმანს დაემსგავსება."
+      },
+      {
+        "language": "fi",
+        "text": "Jos sinulla on vain vasara, kaikki näyttää nauloilta."
+      },
+      {
+        "language": "zh-CN",
+        "text": "如果你只有一把锤子，那么所有东西看起来都像钉子。"
+      },
+      {
+        "language": "eu",
+        "text": "Mailu bat besterik ez baduzu, dena iltze baten antza du."
+      },
+      {
+        "language": "mg",
+        "text": "Raha tantanana fotsiny no anananao dia toy ny fantsika avokoa ny zava-drehetra."
+      },
+      {
+        "language": "th",
+        "text": "ถ้าคุณมีแค่ค้อน ทุกอย่างก็จะดูเหมือนตะปูไปหมด"
+      },
+      {
+        "language": "en",
+        "text": "If you only have a hammer, everything will look like a nail."
+      }
+    ]
+  },
+  "attribution": {
+    "title": "Painted Francolin in Bhigwan August 2025 by Tisha Mukherjee 02",
+    "artist": "Tisha Mukherjee",
+    "credit": "Own work",
+    "license_short_name": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Painted_Francolin_in_Bhigwan_August_2025_by_Tisha_Mukherjee_02.jpg",
+    "share_alike": true,
+    "credit_line": "Painted Francolin in Bhigwan August 2025 by Tisha Mukherjee 02 · Tisha Mukherjee · CC BY-SA 4.0"
+  },
+  "render": {
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "quote_font_size": 66,
+    "quote_lines": 2,
+    "width": 1920,
+    "height": 1280
+  }
+}
