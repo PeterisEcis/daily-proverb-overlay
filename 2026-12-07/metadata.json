@@ -1,0 +1,77 @@
+{
+  "generator": {
+    "name": "daily-proverb-overlay",
+    "version": "0.1.0"
+  },
+  "date": "2026-12-07",
+  "source": {
+    "file_title": "File:Panixersee (Lag da Pigniu) boven Andiast. 26-09-2025. (d.j.b.) 09.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Panixersee_%28Lag_da_Pigniu%29_boven_Andiast._26-09-2025._%28d.j.b.%29_09.jpg/1920px-Panixersee_%28Lag_da_Pigniu%29_boven_Andiast._26-09-2025._%28d.j.b.%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "reported_width": 1600,
+    "reported_height": 1067,
+    "mime": "image/jpeg"
+  },
+  "quote": {
+    "text": "If it looks like a duck, swims like a duck, and quacks like a duck, then it's probably a duck.",
+    "author": null,
+    "source": "https://en.wiktionary.org/wiki/if_it_looks_like_a_duck%2C_swims_like_a_duck%2C_and_quacks_like_a_duck%2C_then_it%27s_probably_a_duck",
+    "provider": "wiktionary",
+    "is_placeholder": false,
+    "original_text": "If it looks like a duck, swims like a duck, and quacks like a duck, then it's probably a duck",
+    "translations": [
+      {
+        "language": "ja",
+        "text": "見た目がアヒルのようで、泳ぎ方もアヒルのようで、鳴き声もアヒルのようなら、それはおそらくアヒルでしょう。"
+      },
+      {
+        "language": "sw",
+        "text": "Ikiwa anaonekana kama bata, huogelea kama bata, na anasikika kama bata, basi labda ni bata."
+      },
+      {
+        "language": "ka",
+        "text": "თუ ის იხვს ჰგავს, იხვივით ცურავს და იხვის ხმას გამოსცემს, მაშინ ეს, სავარაუდოდ, იხვია."
+      },
+      {
+        "language": "fi",
+        "text": "Jos se näyttää ankalta, ui kuin ankka ja kvaakkuu kuin ankka, se on luultavasti ankka."
+      },
+      {
+        "language": "zh-CN",
+        "text": "如果它看起来像鸭子，游起来像鸭子，叫起来也像鸭子，那它很可能就是一只鸭子。"
+      },
+      {
+        "language": "eu",
+        "text": "Ahate baten itxura badu, ahate baten moduan igeri egiten badu eta ahate baten moduan kukurruka egiten badu, oso litekeena da ahate bat izatea."
+      },
+      {
+        "language": "mg",
+        "text": "Raha toa ka mitovy endrika amin'ny ganagana izy io, milomano toy ny ganagana, ary mikiakiaka toy ny ganagana, dia azo inoana fa ganagana tokoa izany."
+      },
+      {
+        "language": "th",
+        "text": "ถ้ามันดูเหมือนเป็ด ว่ายน้ำเหมือนเป็ด และร้องเหมือนเป็ด มันก็คงเป็นเป็ดนั่นแหละ"
+      },
+      {
+        "language": "en",
+        "text": "If it looks like a duck, swims like a duck, and quacks like a duck, then it's probably a duck."
+      }
+    ]
+  },
+  "attribution": {
+    "title": "Panixersee (Lag da Pigniu) boven Andiast. 26-09-2025. (d.j.b.) 09",
+    "artist": "Dominicus Johannes Bergsma.",
+    "credit": "Own work",
+    "license_short_name": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Panixersee_(Lag_da_Pigniu)_boven_Andiast._26-09-2025._(d.j.b.)_09.jpg",
+    "share_alike": true,
+    "credit_line": "Panixersee (Lag da Pigniu) boven Andiast. 26-09-2025. (d.j.b.) 09 · Dominicus Johannes Bergsma. · CC BY-SA 4.0"
+  },
+  "render": {
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "quote_font_size": 66,
+    "quote_lines": 2,
+    "width": 1920,
+    "height": 1280
+  }
+}
