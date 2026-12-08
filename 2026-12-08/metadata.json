@@ -1,0 +1,77 @@
+{
+  "generator": {
+    "name": "daily-proverb-overlay",
+    "version": "0.1.0"
+  },
+  "date": "2026-12-08",
+  "source": {
+    "file_title": "File:2014 Kłodzko, kościół Matki Bożej Różańcowej 32.JPG",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/2014_K%C5%82odzko%2C_ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_R%C3%B3%C5%BCa%C5%84cowej_32.JPG/1920px-2014_K%C5%82odzko%2C_ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_R%C3%B3%C5%BCa%C5%84cowej_32.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "reported_width": 1600,
+    "reported_height": 2768,
+    "mime": "image/jpeg"
+  },
+  "quote": {
+    "text": "Having 12 people who genuinely appreciate you is better than having 6 people who bother you.",
+    "author": null,
+    "source": "https://en.wiktionary.org/wiki/it%27s_better_to_be_judged_by_twelve_than_to_be_carried_by_six",
+    "provider": "wiktionary",
+    "is_placeholder": false,
+    "original_text": "It's better to be judged by twelve than to be carried by six",
+    "translations": [
+      {
+        "language": "ja",
+        "text": "12人に裁かれる方が、6人に担がれるよりましだ"
+      },
+      {
+        "language": "sw",
+        "text": "Ni bora kuhukumiwa na watu 12 kuliko kuungwa mkono na watu 6."
+      },
+      {
+        "language": "ka",
+        "text": "უმჯობესია 12 ადამიანი გაფასებდეს, ვიდრე 6 ადამიანი გაჭიანურებდეს მხარს."
+      },
+      {
+        "language": "fi",
+        "text": "On parempi, että 12 ihmistä arvostaa sinua, kuin että 6 ihmistä raahaa tukesi perässä."
+      },
+      {
+        "language": "zh-CN",
+        "text": "与其让6个人拖着你的后腿支持你，不如让12个人真心欣赏你。"
+      },
+      {
+        "language": "eu",
+        "text": "Hobe da 12 pertsonak benetan estimatzen zaituztela 6 pertsona zu oztopatzen zaituztela baino."
+      },
+      {
+        "language": "mg",
+        "text": "Aleo olona 12 tena mankasitraka anao toy izay olona 6 manelingelina anao."
+      },
+      {
+        "language": "th",
+        "text": "การมีคน 12 คนที่ชื่นชมคุณอย่างแท้จริง ดีกว่าการมีคน 6 คนที่คอยกวนใจคุณ"
+      },
+      {
+        "language": "en",
+        "text": "Having 12 people who genuinely appreciate you is better than having 6 people who bother you."
+      }
+    ]
+  },
+  "attribution": {
+    "title": "2014 Kłodzko, kościół Matki Bożej Różańcowej 32",
+    "artist": "Jacek Halicki",
+    "credit": "Own work",
+    "license_short_name": "CC BY-SA 3.0 pl",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:2014_K%C5%82odzko,_ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_R%C3%B3%C5%BCa%C5%84cowej_32.JPG",
+    "share_alike": true,
+    "credit_line": "2014 Kłodzko, kościół Matki Bożej Różańcowej 32 · Jacek Halicki · CC BY-SA 3.0 pl"
+  },
+  "render": {
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "quote_font_size": 145,
+    "quote_lines": 5,
+    "width": 1920,
+    "height": 3321
+  }
+}
