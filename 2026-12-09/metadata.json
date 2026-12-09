@@ -1,0 +1,77 @@
+{
+  "generator": {
+    "name": "daily-proverb-overlay",
+    "version": "0.1.0"
+  },
+  "date": "2026-12-09",
+  "source": {
+    "file_title": "File:013 White-throated kingfisher in Keoladeo National Park Photo by Giles Laurent.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/013_White-throated_kingfisher_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg/1920px-013_White-throated_kingfisher_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "reported_width": 1600,
+    "reported_height": 1067,
+    "mime": "image/jpeg"
+  },
+  "quote": {
+    "text": "A demon you know is always better than a demon you don't know.",
+    "author": null,
+    "source": "https://en.wiktionary.org/wiki/the_devil_you_know_is_better_than_the_devil_you_don%27t_know",
+    "provider": "wiktionary",
+    "is_placeholder": false,
+    "original_text": "The devil you know is better than the devil you don't know",
+    "translations": [
+      {
+        "language": "ja",
+        "text": "知っている悪魔の方が知らない悪魔よりましだ"
+      },
+      {
+        "language": "sw",
+        "text": "Pepo unayemjua ni bora kuliko pepo usiyemjua."
+      },
+      {
+        "language": "ka",
+        "text": "დემონი, რომელსაც იცნობ, ჯობია დემონს, რომელსაც არ იცნობ."
+      },
+      {
+        "language": "fi",
+        "text": "Demoni, jonka tunnet, on parempi kuin demoni, jota et tunne."
+      },
+      {
+        "language": "zh-CN",
+        "text": "熟悉的恶魔总比陌生的恶魔好。"
+      },
+      {
+        "language": "eu",
+        "text": "Deabru ezagun bat beti da hobea ezezagun bat baino."
+      },
+      {
+        "language": "mg",
+        "text": "Tsara kokoa foana ny demonia fantatra noho ny demonia tsy fantatra."
+      },
+      {
+        "language": "th",
+        "text": "ปีศาจที่รู้จักย่อมดีกว่าปีศาจที่ไม่รู้จักเสมอ"
+      },
+      {
+        "language": "en",
+        "text": "A demon you know is always better than a demon you don't know."
+      }
+    ]
+  },
+  "attribution": {
+    "title": "013 White-throated kingfisher in Keoladeo National Park Photo by Giles Laurent",
+    "artist": "Giles Laurent",
+    "credit": "Own work, from gileslaurent.com",
+    "license_short_name": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:013_White-throated_kingfisher_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg",
+    "share_alike": true,
+    "credit_line": "013 White-throated kingfisher in Keoladeo National Park Photo by Giles Laurent · Giles Laurent · CC BY-SA 4.0"
+  },
+  "render": {
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "quote_font_size": 66,
+    "quote_lines": 2,
+    "width": 1920,
+    "height": 1280
+  }
+}
