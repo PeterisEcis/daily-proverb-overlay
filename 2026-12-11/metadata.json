@@ -1,0 +1,77 @@
+{
+  "generator": {
+    "name": "daily-proverb-overlay",
+    "version": "0.1.0"
+  },
+  "date": "2026-12-11",
+  "source": {
+    "file_title": "File:Ou-Line-Series701-N12.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Ou-Line-Series701-N12.jpg/1920px-Ou-Line-Series701-N12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "reported_width": 1600,
+    "reported_height": 1067,
+    "mime": "image/jpeg"
+  },
+  "quote": {
+    "text": "The darkest time is the period just before sunrise.",
+    "author": null,
+    "source": "https://en.wiktionary.org/wiki/it_is_always_darkest_just_before_the_dawn",
+    "provider": "wiktionary",
+    "is_placeholder": false,
+    "original_text": "It is always darkest just before the dawn",
+    "translations": [
+      {
+        "language": "ja",
+        "text": "夜明け前が一番暗い"
+      },
+      {
+        "language": "sw",
+        "text": "Saa yenye giza zaidi ni kabla tu ya alfajiri."
+      },
+      {
+        "language": "ka",
+        "text": "ყველაზე ბნელი საათი გამთენიის წინ არის."
+      },
+      {
+        "language": "fi",
+        "text": "Pimein hetki on ennen aamunkoittoa."
+      },
+      {
+        "language": "zh-CN",
+        "text": "黎明前是最黑暗的时刻。"
+      },
+      {
+        "language": "eu",
+        "text": "Ordurik ilunena egunsentia baino lehenagokoa da."
+      },
+      {
+        "language": "mg",
+        "text": "Ny ora maizina indrindra dia alohan'ny fiposahan'ny masoandro."
+      },
+      {
+        "language": "th",
+        "text": "ช่วงเวลาที่มืดมิดที่สุดคือช่วงก่อนพระอาทิตย์ขึ้น"
+      },
+      {
+        "language": "en",
+        "text": "The darkest time is the period just before sunrise."
+      }
+    ]
+  },
+  "attribution": {
+    "title": "Ou-Line-Series701-N12",
+    "artist": "MaedaAkihiko",
+    "credit": "Own work",
+    "license_short_name": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Ou-Line-Series701-N12.jpg",
+    "share_alike": true,
+    "credit_line": "Ou-Line-Series701-N12 · MaedaAkihiko · CC BY-SA 4.0"
+  },
+  "render": {
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "quote_font_size": 66,
+    "quote_lines": 2,
+    "width": 1920,
+    "height": 1280
+  }
+}
