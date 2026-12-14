@@ -1,0 +1,77 @@
+{
+  "generator": {
+    "name": "daily-proverb-overlay",
+    "version": "0.1.0"
+  },
+  "date": "2026-12-14",
+  "source": {
+    "file_title": "File:Castillo de Hohenwerfen, Werfen, Austria, 2019-05-17, DD 119.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Castillo_de_Hohenwerfen%2C_Werfen%2C_Austria%2C_2019-05-17%2C_DD_119.jpg/1920px-Castillo_de_Hohenwerfen%2C_Werfen%2C_Austria%2C_2019-05-17%2C_DD_119.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "reported_width": 1600,
+    "reported_height": 1148,
+    "mime": "image/jpeg"
+  },
+  "quote": {
+    "text": "If you have pork, you can eat pork and eggs. If you have eggs...",
+    "author": null,
+    "source": "https://en.wiktionary.org/wiki/if_we_had_some_ham_we_could_have_some_ham_and_eggs%2C_if_we_had_some_eggs",
+    "provider": "wiktionary",
+    "is_placeholder": false,
+    "original_text": "If we had some ham we could have some ham and eggs, if we had some eggs",
+    "translations": [
+      {
+        "language": "ja",
+        "text": "ハムがあればハムエッグが食べられるし、卵があれば"
+      },
+      {
+        "language": "sw",
+        "text": "Ukiwa na ham, unaweza kula ham na mayai, na ukiwa na mayai..."
+      },
+      {
+        "language": "ka",
+        "text": "თუ ლორი გაქვთ, შეგიძლიათ ლორი და კვერცხი მიირთვათ, ხოლო თუ კვერცხი გაქვთ..."
+      },
+      {
+        "language": "fi",
+        "text": "Jos sinulla on kinkkua, voit ottaa kinkkua ja munia, ja jos sinulla on munia..."
+      },
+      {
+        "language": "zh-CN",
+        "text": "如果你有火腿，你可以吃火腿鸡蛋；如果你有鸡蛋……"
+      },
+      {
+        "language": "eu",
+        "text": "Urdaiazpikoa baduzu, urdaiazpikoa eta arrautzak jan ditzakezu; arrautzak badituzu..."
+      },
+      {
+        "language": "mg",
+        "text": "Raha manana henakisoa ianao dia afaka mihinana henakisoa sy atody; raha manana atody ianao..."
+      },
+      {
+        "language": "th",
+        "text": "ถ้าคุณมีเนื้อหมู คุณก็กินหมูและไข่ได้ ถ้าคุณมีไข่..."
+      },
+      {
+        "language": "en",
+        "text": "If you have pork, you can eat pork and eggs. If you have eggs..."
+      }
+    ]
+  },
+  "attribution": {
+    "title": "Castillo de Hohenwerfen, Werfen, Austria, 2019-05-17, DD 119",
+    "artist": "Diego Delso",
+    "credit": "Own work",
+    "license_short_name": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Castillo_de_Hohenwerfen,_Werfen,_Austria,_2019-05-17,_DD_119.jpg",
+    "share_alike": true,
+    "credit_line": "Castillo de Hohenwerfen, Werfen, Austria, 2019-05-17, DD 119 · Diego Delso · CC BY-SA 4.0"
+  },
+  "render": {
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "quote_font_size": 71,
+    "quote_lines": 2,
+    "width": 1920,
+    "height": 1377
+  }
+}
