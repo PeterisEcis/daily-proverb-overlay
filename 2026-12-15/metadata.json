@@ -1,0 +1,77 @@
+{
+  "generator": {
+    "name": "daily-proverb-overlay",
+    "version": "0.1.0"
+  },
+  "date": "2026-12-15",
+  "source": {
+    "file_title": "File:Ice tube.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Ice_tube.jpg/1920px-Ice_tube.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "reported_width": 1600,
+    "reported_height": 1065,
+    "mime": "image/jpeg"
+  },
+  "quote": {
+    "text": "Lost money will always come back to haunt you.",
+    "author": null,
+    "source": "https://en.wiktionary.org/wiki/a_bad_penny_always_comes_back",
+    "provider": "wiktionary",
+    "is_placeholder": false,
+    "original_text": "A bad penny always comes back",
+    "translations": [
+      {
+        "language": "ja",
+        "text": "悪い金は必ず戻ってくる"
+      },
+      {
+        "language": "sw",
+        "text": "Pesa mbaya hurejea kila wakati"
+      },
+      {
+        "language": "ka",
+        "text": "ცუდი ფული ყოველთვის ბრუნდება"
+      },
+      {
+        "language": "fi",
+        "text": "Huono raha palaa aina takaisin"
+      },
+      {
+        "language": "zh-CN",
+        "text": "坏钱总会回来的。"
+      },
+      {
+        "language": "eu",
+        "text": "Diru txarra beti itzultzen da."
+      },
+      {
+        "language": "mg",
+        "text": "Miverina foana ny vola ratsy."
+      },
+      {
+        "language": "th",
+        "text": "เงินเสียจะย้อนกลับมาหาคุณเสมอ"
+      },
+      {
+        "language": "en",
+        "text": "Lost money will always come back to haunt you."
+      }
+    ]
+  },
+  "attribution": {
+    "title": "Ice tube",
+    "artist": "Erwan AMICE",
+    "credit": "Own work",
+    "license_short_name": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Ice_tube.jpg",
+    "share_alike": false,
+    "credit_line": "Ice tube · Erwan AMICE · CC BY 4.0"
+  },
+  "render": {
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "quote_font_size": 66,
+    "quote_lines": 1,
+    "width": 1920,
+    "height": 1278
+  }
+}
