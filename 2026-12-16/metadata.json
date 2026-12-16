@@ -1,0 +1,77 @@
+{
+  "generator": {
+    "name": "daily-proverb-overlay",
+    "version": "0.1.0"
+  },
+  "date": "2026-12-16",
+  "source": {
+    "file_title": "File:Common tree snake (Dendrelaphis punctulatus) Daintree 4.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Common_tree_snake_%28Dendrelaphis_punctulatus%29_Daintree_4.jpg/1920px-Common_tree_snake_%28Dendrelaphis_punctulatus%29_Daintree_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "reported_width": 1600,
+    "reported_height": 1036,
+    "mime": "image/jpeg"
+  },
+  "quote": {
+    "text": "Just one glass won't be enough to bring spring.",
+    "author": null,
+    "source": "https://en.wiktionary.org/wiki/one_swallow_does_not_make_a_spring",
+    "provider": "wiktionary",
+    "is_placeholder": false,
+    "original_text": "One swallow does not make a spring",
+    "translations": [
+      {
+        "language": "ja",
+        "text": "ツバメ一羽では春は訪れない"
+      },
+      {
+        "language": "sw",
+        "text": "Kumeza moja haitoshi kuleta chemchemi."
+      },
+      {
+        "language": "ka",
+        "text": "ერთი ყლაპვა გაზაფხულის მოსაყვანად საკმარისი არ არის."
+      },
+      {
+        "language": "fi",
+        "text": "Yksi pääsky ei riitä kevään tuomiseen."
+      },
+      {
+        "language": "zh-CN",
+        "text": "一只燕子不足以带来春天。"
+      },
+      {
+        "language": "eu",
+        "text": "Trago bat ez da nahikoa udaberria ekartzeko."
+      },
+      {
+        "language": "mg",
+        "text": "Tsy ampy ny fisotroana iray monja mba hitondra lohataona."
+      },
+      {
+        "language": "th",
+        "text": "ดื่มแค่แก้วเดียวคงไม่พอที่จะนำพาฤดูใบไม้ผลิมาได้"
+      },
+      {
+        "language": "en",
+        "text": "Just one glass won't be enough to bring spring."
+      }
+    ]
+  },
+  "attribution": {
+    "title": "Common tree snake (Dendrelaphis punctulatus) Daintree 4",
+    "artist": "Charles J. Sharp",
+    "credit": "Own work, from Sharp Photography, sharpphotography.co.uk",
+    "license_short_name": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Common_tree_snake_(Dendrelaphis_punctulatus)_Daintree_4.jpg",
+    "share_alike": true,
+    "credit_line": "Common tree snake (Dendrelaphis punctulatus) Daintree 4 · Charles J. Sharp · CC BY-SA 4.0"
+  },
+  "render": {
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "quote_font_size": 64,
+    "quote_lines": 1,
+    "width": 1920,
+    "height": 1243
+  }
+}
