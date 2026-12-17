@@ -1,0 +1,77 @@
+{
+  "generator": {
+    "name": "daily-proverb-overlay",
+    "version": "0.1.0"
+  },
+  "date": "2026-12-17",
+  "source": {
+    "file_title": "File:Paro Taktsang, Bhutan (edited).jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Paro_Taktsang%2C_Bhutan_%28edited%29.jpg/1920px-Paro_Taktsang%2C_Bhutan_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "reported_width": 1600,
+    "reported_height": 1048,
+    "mime": "image/jpeg"
+  },
+  "quote": {
+    "text": "Ancient proverbs often appear in pairs.",
+    "author": null,
+    "source": "https://en.wiktionary.org/wiki/proverbs_often_come_in_pairs",
+    "provider": "wiktionary",
+    "is_placeholder": false,
+    "original_text": "Proverbs often come in pairs",
+    "translations": [
+      {
+        "language": "ja",
+        "text": "ことわざはしばしば対になって現れる"
+      },
+      {
+        "language": "sw",
+        "text": "Methali mara nyingi huonekana katika jozi."
+      },
+      {
+        "language": "ka",
+        "text": "ანდაზები ხშირად წყვილებად ჩნდება."
+      },
+      {
+        "language": "fi",
+        "text": "Sananlaskut esiintyvät usein pareittain."
+      },
+      {
+        "language": "zh-CN",
+        "text": "谚语通常成对出现。"
+      },
+      {
+        "language": "eu",
+        "text": "Esaera zaharrak normalean bikoteka agertzen dira."
+      },
+      {
+        "language": "mg",
+        "text": "Mazàna ny ohabolana taloha dia miseho tsiroaroa."
+      },
+      {
+        "language": "th",
+        "text": "สุภาษิตโบราณมักปรากฏเป็นคู่ๆ"
+      },
+      {
+        "language": "en",
+        "text": "Ancient proverbs often appear in pairs."
+      }
+    ]
+  },
+  "attribution": {
+    "title": "Paro Taktsang, Bhutan (edited)",
+    "artist": "Original: Nina R from Africa Derivative work: UnpetitproleX",
+    "credit": "Paro Taktsang, Bhutan This file was derived from: Paro Taktsang, Bhutan (49694480001).jpg",
+    "license_short_name": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg",
+    "share_alike": false,
+    "credit_line": "Paro Taktsang, Bhutan (edited) · Original: Nina R from Africa Derivative work: UnpetitproleX · CC BY 2.0"
+  },
+  "render": {
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "quote_font_size": 65,
+    "quote_lines": 1,
+    "width": 1920,
+    "height": 1257
+  }
+}
