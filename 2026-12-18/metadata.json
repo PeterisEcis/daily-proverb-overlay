@@ -1,0 +1,77 @@
+{
+  "generator": {
+    "name": "daily-proverb-overlay",
+    "version": "0.1.0"
+  },
+  "date": "2026-12-18",
+  "source": {
+    "file_title": "File:004 Chital in Keoladeo National Park Photo by Giles Laurent.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg/1920px-004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "reported_width": 1600,
+    "reported_height": 1067,
+    "mime": "image/jpeg"
+  },
+  "quote": {
+    "text": "Adding a teaspoon of sugar may help make swallowing the medicine easier.",
+    "author": null,
+    "source": "https://en.wiktionary.org/wiki/a_spoonful_of_sugar_helps_the_medicine_go_down",
+    "provider": "wiktionary",
+    "is_placeholder": false,
+    "original_text": "A spoonful of sugar helps the medicine go down",
+    "translations": [
+      {
+        "language": "ja",
+        "text": "砂糖をひとさじ加えると薬が飲みやすくなる"
+      },
+      {
+        "language": "sw",
+        "text": "Kuongeza kijiko cha sukari hurahisisha kumeza dawa."
+      },
+      {
+        "language": "ka",
+        "text": "ერთი კოვზი შაქრის დამატება წამლის გადაყლაპვას აადვილებს."
+      },
+      {
+        "language": "fi",
+        "text": "Lusikallisen sokerin lisääminen helpottaa lääkkeen nielemistä."
+      },
+      {
+        "language": "zh-CN",
+        "text": "加一勺糖可以让药更容易下咽。"
+      },
+      {
+        "language": "eu",
+        "text": "Koilarakada bat azukre gehitzeak sendagaia errazago irenstea egin dezake."
+      },
+      {
+        "language": "mg",
+        "text": "Ny fanampiana siramamy iray sotrokely dia mety hanamora ny atelina ny fanafody."
+      },
+      {
+        "language": "th",
+        "text": "การเติมน้ำตาลหนึ่งช้อนชาอาจช่วยให้กลืนยาได้ง่ายขึ้น"
+      },
+      {
+        "language": "en",
+        "text": "Adding a teaspoon of sugar may help make swallowing the medicine easier."
+      }
+    ]
+  },
+  "attribution": {
+    "title": "004 Chital in Keoladeo National Park Photo by Giles Laurent",
+    "artist": "Giles Laurent",
+    "credit": "Own work, from gileslaurent.com",
+    "license_short_name": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg",
+    "share_alike": true,
+    "credit_line": "004 Chital in Keoladeo National Park Photo by Giles Laurent · Giles Laurent · CC BY-SA 4.0"
+  },
+  "render": {
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "quote_font_size": 66,
+    "quote_lines": 2,
+    "width": 1920,
+    "height": 1280
+  }
+}
