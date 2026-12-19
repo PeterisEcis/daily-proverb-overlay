@@ -1,0 +1,77 @@
+{
+  "generator": {
+    "name": "daily-proverb-overlay",
+    "version": "0.1.0"
+  },
+  "date": "2026-12-19",
+  "source": {
+    "file_title": "File:Watercock in Bhigwan August 2025 by Tisha Mukherjee 04.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg/1920px-Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "reported_width": 1600,
+    "reported_height": 1067,
+    "mime": "image/jpeg"
+  },
+  "quote": {
+    "text": "Hunger is the best seasoning.",
+    "author": null,
+    "source": "https://en.wiktionary.org/wiki/hunger_is_the_best_sauce",
+    "provider": "wiktionary",
+    "is_placeholder": false,
+    "original_text": "Hunger is the best sauce",
+    "translations": [
+      {
+        "language": "ja",
+        "text": "空腹は最高のソースだ"
+      },
+      {
+        "language": "sw",
+        "text": "Njaa ndiyo mchuzi bora zaidi."
+      },
+      {
+        "language": "ka",
+        "text": "შიმშილი საუკეთესო სოუსია."
+      },
+      {
+        "language": "fi",
+        "text": "Nälkä on paras kastike."
+      },
+      {
+        "language": "zh-CN",
+        "text": "饥饿是最好的调味料。"
+      },
+      {
+        "language": "eu",
+        "text": "Gosea da ongailurik onena."
+      },
+      {
+        "language": "mg",
+        "text": "Ny hanoanana no zava-manitra tsara indrindra."
+      },
+      {
+        "language": "th",
+        "text": "ความหิวคือเครื่องปรุงรสที่ดีที่สุด"
+      },
+      {
+        "language": "en",
+        "text": "Hunger is the best seasoning."
+      }
+    ]
+  },
+  "attribution": {
+    "title": "Watercock in Bhigwan August 2025 by Tisha Mukherjee 04",
+    "artist": "Tisha Mukherjee",
+    "credit": "Own work",
+    "license_short_name": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg",
+    "share_alike": true,
+    "credit_line": "Watercock in Bhigwan August 2025 by Tisha Mukherjee 04 · Tisha Mukherjee · CC BY-SA 4.0"
+  },
+  "render": {
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "quote_font_size": 66,
+    "quote_lines": 1,
+    "width": 1920,
+    "height": 1280
+  }
+}
