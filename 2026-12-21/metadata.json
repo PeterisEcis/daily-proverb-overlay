@@ -1,0 +1,77 @@
+{
+  "generator": {
+    "name": "daily-proverb-overlay",
+    "version": "0.1.0"
+  },
+  "date": "2026-12-21",
+  "source": {
+    "file_title": "File:Château de Brissac - Sud Est.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg/1920px-Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "reported_width": 1600,
+    "reported_height": 1061,
+    "mime": "image/jpeg"
+  },
+  "quote": {
+    "text": "Once you become a thief, you remain a thief for life.",
+    "author": null,
+    "source": "https://en.wiktionary.org/wiki/once_a_thief%2C_always_a_thief",
+    "provider": "wiktionary",
+    "is_placeholder": false,
+    "original_text": "Once a thief, always a thief",
+    "translations": [
+      {
+        "language": "ja",
+        "text": "一度泥棒になったら、一生泥棒だ"
+      },
+      {
+        "language": "sw",
+        "text": "Ukishakuwa mwizi, wewe ni mwizi wa maisha yote."
+      },
+      {
+        "language": "ka",
+        "text": "როგორც კი ქურდი გახდები, მთელი ცხოვრება ქურდი რჩები."
+      },
+      {
+        "language": "fi",
+        "text": "Kun sinusta tulee varas, pysyt varasena koko loppuelämäsi."
+      },
+      {
+        "language": "zh-CN",
+        "text": "一旦你成了小偷，你这辈子就永远是小偷。"
+      },
+      {
+        "language": "eu",
+        "text": "Behin lapur bihurtuta, bizitza osorako lapurra izango zara."
+      },
+      {
+        "language": "mg",
+        "text": "Raha vao lasa mpangalatra ianao dia ho mpangalatra mandritra ny androm-piainanao."
+      },
+      {
+        "language": "th",
+        "text": "เมื่อคุณกลายเป็นขโมยแล้ว คุณก็จะเป็นขโมยไปตลอดชีวิต"
+      },
+      {
+        "language": "en",
+        "text": "Once you become a thief, you remain a thief for life."
+      }
+    ]
+  },
+  "attribution": {
+    "title": "Château de Brissac - Sud Est",
+    "artist": "JackyM59",
+    "credit": "Own work",
+    "license_short_name": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg",
+    "share_alike": true,
+    "credit_line": "Château de Brissac - Sud Est · JackyM59 · CC BY-SA 4.0"
+  },
+  "render": {
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "quote_font_size": 66,
+    "quote_lines": 2,
+    "width": 1920,
+    "height": 1273
+  }
+}
