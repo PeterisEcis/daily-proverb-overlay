@@ -1,0 +1,77 @@
+{
+  "generator": {
+    "name": "daily-proverb-overlay",
+    "version": "0.1.0"
+  },
+  "date": "2026-12-22",
+  "source": {
+    "file_title": "File:Barcelona - Farola Avenida Gaudi.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Barcelona_-_Farola_Avenida_Gaudi.jpg/1920px-Barcelona_-_Farola_Avenida_Gaudi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "reported_width": 1600,
+    "reported_height": 2415,
+    "mime": "image/jpeg"
+  },
+  "quote": {
+    "text": "The train's whistle couldn't attract the train.",
+    "author": null,
+    "source": "https://en.wiktionary.org/wiki/the_whistle_does_not_pull_the_train",
+    "provider": "wiktionary",
+    "is_placeholder": false,
+    "original_text": "The whistle does not pull the train",
+    "translations": [
+      {
+        "language": "ja",
+        "text": "汽笛は列車を牽引しない"
+      },
+      {
+        "language": "sw",
+        "text": "Mfilimbio ya treni haivuti treni."
+      },
+      {
+        "language": "ka",
+        "text": "მატარებლის სასტვენი მატარებელს არ იზიდავს."
+      },
+      {
+        "language": "fi",
+        "text": "Junan pilli ei houkuttele junaa puoleensa."
+      },
+      {
+        "language": "zh-CN",
+        "text": "火车汽笛声并不能吸引火车。"
+      },
+      {
+        "language": "eu",
+        "text": "Trenaren txistu-hotsak ezin du trena erakarri."
+      },
+      {
+        "language": "mg",
+        "text": "Ny feon'ny sioka lamasinina dia tsy afaka misarika ny lamasinina."
+      },
+      {
+        "language": "th",
+        "text": "เสียงหวีดของรถไฟไม่สามารถดึงดูดรถไฟได้"
+      },
+      {
+        "language": "en",
+        "text": "The train's whistle couldn't attract the train."
+      }
+    ]
+  },
+  "attribution": {
+    "title": "Barcelona - Farola Avenida Gaudi",
+    "artist": "Selbymay",
+    "credit": "Own work",
+    "license_short_name": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Farola_Avenida_Gaudi.jpg",
+    "share_alike": true,
+    "credit_line": "Barcelona - Farola Avenida Gaudi · Selbymay · CC BY-SA 3.0"
+  },
+  "render": {
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "quote_font_size": 150,
+    "quote_lines": 3,
+    "width": 1920,
+    "height": 2898
+  }
+}
