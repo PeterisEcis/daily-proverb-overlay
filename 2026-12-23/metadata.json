@@ -1,0 +1,77 @@
+{
+  "generator": {
+    "name": "daily-proverb-overlay",
+    "version": "0.1.0"
+  },
+  "date": "2026-12-23",
+  "source": {
+    "file_title": "File:Amaryllis (Hippeastrum) 18-01-2025. (actm.) 04.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Amaryllis_%28Hippeastrum%29_18-01-2025._%28actm.%29_04.jpg/1920px-Amaryllis_%28Hippeastrum%29_18-01-2025._%28actm.%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "reported_width": 1600,
+    "reported_height": 2599,
+    "mime": "image/jpeg"
+  },
+  "quote": {
+    "text": "There's no need to rush.",
+    "author": null,
+    "source": "https://en.wiktionary.org/wiki/hurry_hurry_has_no_blessings",
+    "provider": "wiktionary",
+    "is_placeholder": false,
+    "original_text": "Hurry hurry has no blessings",
+    "translations": [
+      {
+        "language": "ja",
+        "text": "急ぐことには何のメリットもない"
+      },
+      {
+        "language": "sw",
+        "text": "Hakuna faida ya kukimbilia."
+      },
+      {
+        "language": "ka",
+        "text": "აჩქარებას აზრი არ აქვს."
+      },
+      {
+        "language": "fi",
+        "text": "Ei ole mitään järkeä kiirehtiä."
+      },
+      {
+        "language": "zh-CN",
+        "text": "没必要着急。"
+      },
+      {
+        "language": "eu",
+        "text": "Ez dago presarik."
+      },
+      {
+        "language": "mg",
+        "text": "Tsy misy maika."
+      },
+      {
+        "language": "th",
+        "text": "ไม่ต้องรีบร้อนก็ได้"
+      },
+      {
+        "language": "en",
+        "text": "There's no need to rush."
+      }
+    ]
+  },
+  "attribution": {
+    "title": "Amaryllis (Hippeastrum) 18-01-2025. (actm.) 04",
+    "artist": "Agnes Monkelbaan",
+    "credit": "Own work",
+    "license_short_name": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Amaryllis_(Hippeastrum)_18-01-2025._(actm.)_04.jpg",
+    "share_alike": true,
+    "credit_line": "Amaryllis (Hippeastrum) 18-01-2025. (actm.) 04 · Agnes Monkelbaan · CC BY-SA 4.0"
+  },
+  "render": {
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "quote_font_size": 162,
+    "quote_lines": 2,
+    "width": 1920,
+    "height": 3119
+  }
+}
