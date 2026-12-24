@@ -1,0 +1,77 @@
+{
+  "generator": {
+    "name": "daily-proverb-overlay",
+    "version": "0.1.0"
+  },
+  "date": "2026-12-24",
+  "source": {
+    "file_title": "File:Phipps Conservatory winter 2015 Broderie Room.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Phipps_Conservatory_winter_2015_Broderie_Room.jpg/1920px-Phipps_Conservatory_winter_2015_Broderie_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "reported_width": 1600,
+    "reported_height": 1068,
+    "mime": "image/jpeg"
+  },
+  "quote": {
+    "text": "Many fathers achieve success, but failure is never good for anyone.",
+    "author": null,
+    "source": "https://en.wiktionary.org/wiki/success_has_many_fathers%2C_failure_is_an_orphan",
+    "provider": "wiktionary",
+    "is_placeholder": false,
+    "original_text": "Success has many fathers, failure is an orphan",
+    "translations": [
+      {
+        "language": "ja",
+        "text": "成功には多くの父がいるが、失敗は孤児である"
+      },
+      {
+        "language": "sw",
+        "text": "Mafanikio yana baba wengi, lakini kushindwa ni yatima."
+      },
+      {
+        "language": "ka",
+        "text": "წარმატებას ბევრი მამა ჰყავს, მაგრამ წარუმატებლობა ობოლია."
+      },
+      {
+        "language": "fi",
+        "text": "Menestyksellä on monta isää, mutta epäonnistuminen on orpo."
+      },
+      {
+        "language": "zh-CN",
+        "text": "成功有很多父亲，而失败却无人认领。"
+      },
+      {
+        "language": "eu",
+        "text": "Arrakastak aita asko ditu, baina porrota aldarrikatu gabe geratzen da."
+      },
+      {
+        "language": "mg",
+        "text": "Maro ny ray manana fahombiazana, fa ny tsy fahombiazana kosa tsy mba misy mahazo tombony."
+      },
+      {
+        "language": "th",
+        "text": "พ่อหลายคนประสบความสำเร็จ แต่ความล้มเหลวไม่เป็นผลดีต่อใครเลย"
+      },
+      {
+        "language": "en",
+        "text": "Many fathers achieve success, but failure is never good for anyone."
+      }
+    ]
+  },
+  "attribution": {
+    "title": "Phipps Conservatory winter 2015 Broderie Room",
+    "artist": "Dllu",
+    "credit": "Own work",
+    "license_short_name": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Phipps_Conservatory_winter_2015_Broderie_Room.jpg",
+    "share_alike": true,
+    "credit_line": "Phipps Conservatory winter 2015 Broderie Room · Dllu · CC BY-SA 4.0"
+  },
+  "render": {
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "quote_font_size": 66,
+    "quote_lines": 2,
+    "width": 1920,
+    "height": 1281
+  }
+}
