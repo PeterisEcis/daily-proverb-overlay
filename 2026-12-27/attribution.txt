@@ -1,0 +1,7 @@
+Title:   A Meat Stall with the Holy Family Giving Alms (The Butcher’s Stall) title QS:P1476,en:"A Meat Stall with the Holy Family Giving Alms (The Butcher’s Stall) " label QS:Len,"A Meat Stall with the Holy Family Giving Alms (The Butcher’s Stall) " label QS:Les,"Un puesto de carnicero con la huida a Egipto" label QS:Lja,"施しを与える聖家族のいる肉の屋台" label QS:Lfr,"Étal de viande avec la Sainte Famille faisant l'aumône durant la Fuite en Égypte" label QS:Lru,"Мясная лавка со святым семейством, раздающим милостыню" label QS:Lsv,"Slaktarboden (North Carolina Museum of Art)" label QS:Lpl,"Stoisko rzeźnika z ucieczką do Egiptu" label QS:Lhe,"חנות של קצב עם המשפחה הקדושה המחלקת צדקה" label QS:Lnl,"Vleeskraam bij een herberg, met Maria die aalmoezen uitdeelt" label QS:Lzh,"肉铺与圣家族的施舍" label QS:Lde,"Fleischerladen mit der heiligen Familie, die Almosen gibt" label QS:Lbg,"Сергия за месо" label QS:Lfa,"دکه گوشت‌فروشی و خانواده مقدس در حال دادن صدقه" label QS:Lda,"En slagterbod med Den Hellige Familie, der giver almisser"
+Author:  Pieter Aertsen
+Source:  https://commons.wikimedia.org/wiki/File:A_Meat_Stall_with_the_Holy_Family_Giving_Alms_-_Pieter_Aertsen_-_Google_Cultural_Institute.jpg
+License: Public domain
+Credit:  Google Arts & Culture — fgF8j5tB3UFgAg
+
+This image is a derivative work: a quote has been composited onto the original.
