@@ -1,0 +1,77 @@
+{
+  "generator": {
+    "name": "daily-proverb-overlay",
+    "version": "0.1.0"
+  },
+  "date": "2026-12-29",
+  "source": {
+    "file_title": "File:Palenis December 2021-1.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Palenis_December_2021-1.jpg/1920px-Palenis_December_2021-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "reported_width": 1600,
+    "reported_height": 2314,
+    "mime": "image/jpeg"
+  },
+  "quote": {
+    "text": "Doing good deeds will surely be rewarded.",
+    "author": null,
+    "source": "https://en.wiktionary.org/wiki/one_good_turn_deserves_another",
+    "provider": "wiktionary",
+    "is_placeholder": false,
+    "original_text": "One good turn deserves another",
+    "translations": [
+      {
+        "language": "ja",
+        "text": "善行には善行で報いる"
+      },
+      {
+        "language": "sw",
+        "text": "Matendo mema hulipwa kwa matendo mema."
+      },
+      {
+        "language": "ka",
+        "text": "კეთილი საქმეები კეთილი საქმეებით დაჯილდოვდება."
+      },
+      {
+        "language": "fi",
+        "text": "Hyvät teot palkitaan hyvillä teoilla."
+      },
+      {
+        "language": "zh-CN",
+        "text": "善行必有善报。"
+      },
+      {
+        "language": "eu",
+        "text": "Ekintza onek saria izango dute zalantzarik gabe."
+      },
+      {
+        "language": "mg",
+        "text": "Azo antoka fa hovalian-tsoa ny asa soa."
+      },
+      {
+        "language": "th",
+        "text": "การทำความดีจะได้รับผลตอบแทนอย่างแน่นอน"
+      },
+      {
+        "language": "en",
+        "text": "Doing good deeds will surely be rewarded."
+      }
+    ]
+  },
+  "attribution": {
+    "title": "Palenis December 2021-1",
+    "artist": "Alvesgaspar",
+    "credit": "Own work",
+    "license_short_name": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Palenis_December_2021-1.jpg",
+    "share_alike": true,
+    "credit_line": "Palenis December 2021-1 · Alvesgaspar · CC BY-SA 4.0"
+  },
+  "render": {
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "quote_font_size": 144,
+    "quote_lines": 2,
+    "width": 1920,
+    "height": 2777
+  }
+}
