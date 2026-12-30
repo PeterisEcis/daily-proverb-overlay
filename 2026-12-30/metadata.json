@@ -1,0 +1,77 @@
+{
+  "generator": {
+    "name": "daily-proverb-overlay",
+    "version": "0.1.0"
+  },
+  "date": "2026-12-30",
+  "source": {
+    "file_title": "File:Vitoria - Parque de Olárizu - Niebla y cencellada -BT- 01.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg/1920px-Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "reported_width": 1600,
+    "reported_height": 1263,
+    "mime": "image/jpeg"
+  },
+  "quote": {
+    "text": "Life is only lived once.",
+    "author": null,
+    "source": "https://en.wiktionary.org/wiki/you_only_go_around_once",
+    "provider": "wiktionary",
+    "is_placeholder": false,
+    "original_text": "You only go around once",
+    "translations": [
+      {
+        "language": "ja",
+        "text": "人生は一度きり"
+      },
+      {
+        "language": "sw",
+        "text": "Unaishi mara moja tu."
+      },
+      {
+        "language": "ka",
+        "text": "მხოლოდ ერთხელ ცხოვრობ."
+      },
+      {
+        "language": "fi",
+        "text": "Elät vain kerran."
+      },
+      {
+        "language": "zh-CN",
+        "text": "人生只有一次。"
+      },
+      {
+        "language": "eu",
+        "text": "Bizitza behin bakarrik da."
+      },
+      {
+        "language": "mg",
+        "text": "Indray mandeha ihany ny fiainana."
+      },
+      {
+        "language": "th",
+        "text": "ชีวิตมีเพียงครั้งเดียวเท่านั้น"
+      },
+      {
+        "language": "en",
+        "text": "Life is only lived once."
+      }
+    ]
+  },
+  "attribution": {
+    "title": "Vitoria - Parque de Olárizu - Niebla y cencellada -BT- 01",
+    "artist": "Basotxerri",
+    "credit": "Own work",
+    "license_short_name": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg",
+    "share_alike": true,
+    "credit_line": "Vitoria - Parque de Olárizu - Niebla y cencellada -BT- 01 · Basotxerri · CC BY-SA 4.0"
+  },
+  "render": {
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "quote_font_size": 78,
+    "quote_lines": 1,
+    "width": 1920,
+    "height": 1516
+  }
+}
