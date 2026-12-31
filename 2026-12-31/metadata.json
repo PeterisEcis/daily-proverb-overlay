@@ -1,0 +1,77 @@
+{
+  "generator": {
+    "name": "daily-proverb-overlay",
+    "version": "0.1.0"
+  },
+  "date": "2026-12-31",
+  "source": {
+    "file_title": "File:Snowflake (lumehelves).jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Snowflake_%28lumehelves%29.jpg/1920px-Snowflake_%28lumehelves%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "reported_width": 1600,
+    "reported_height": 1280,
+    "mime": "image/jpeg"
+  },
+  "quote": {
+    "text": "Wicked people cannot sleep peacefully.",
+    "author": null,
+    "source": "https://en.wiktionary.org/wiki/no_sleep_for_the_wicked",
+    "provider": "wiktionary",
+    "is_placeholder": false,
+    "original_text": "No sleep for the wicked",
+    "translations": [
+      {
+        "language": "ja",
+        "text": "悪人に眠りはない"
+      },
+      {
+        "language": "sw",
+        "text": "Hakuna usingizi kwa waovu."
+      },
+      {
+        "language": "ka",
+        "text": "ბოროტმოქმედთათვის ძილი არ არის."
+      },
+      {
+        "language": "fi",
+        "text": "Jumalattomat eivät saa unta."
+      },
+      {
+        "language": "zh-CN",
+        "text": "恶人无法安眠。"
+      },
+      {
+        "language": "eu",
+        "text": "Jende gaiztoak ezin du bakean lo egin."
+      },
+      {
+        "language": "mg",
+        "text": "Tsy afaka matory am-pilaminana ny olon-dratsy."
+      },
+      {
+        "language": "th",
+        "text": "คนชั่วไม่สามารถนอนหลับอย่างสงบได้"
+      },
+      {
+        "language": "en",
+        "text": "Wicked people cannot sleep peacefully."
+      }
+    ]
+  },
+  "attribution": {
+    "title": "Snowflake (lumehelves)",
+    "artist": "Janek Lass",
+    "credit": "Own work",
+    "license_short_name": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Snowflake_(lumehelves).jpg",
+    "share_alike": false,
+    "credit_line": "Snowflake (lumehelves) · Janek Lass · CC BY 4.0"
+  },
+  "render": {
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "quote_font_size": 79,
+    "quote_lines": 1,
+    "width": 1920,
+    "height": 1536
+  }
+}
