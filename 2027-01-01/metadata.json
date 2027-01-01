@@ -1,0 +1,77 @@
+{
+  "generator": {
+    "name": "daily-proverb-overlay",
+    "version": "0.1.0"
+  },
+  "date": "2027-01-01",
+  "source": {
+    "file_title": "File:Porto Covo January 2014-10a.jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Porto_Covo_January_2014-10a.jpg/1920px-Porto_Covo_January_2014-10a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "reported_width": 1600,
+    "reported_height": 921,
+    "mime": "image/jpeg"
+  },
+  "quote": {
+    "text": "The sex you received wasn't worth it.",
+    "author": null,
+    "source": "https://en.wiktionary.org/wiki/the_fucking_you_get_isn%27t_worth_the_fucking_you_get",
+    "provider": "wiktionary",
+    "is_placeholder": false,
+    "original_text": "The fucking you get isn't worth the fucking you get",
+    "translations": [
+      {
+        "language": "ja",
+        "text": "お前が受けるセックスは、お前が受けるセックスに見合うものではない"
+      },
+      {
+        "language": "sw",
+        "text": "Ngono unayopokea haifai ngono unayopokea."
+      },
+      {
+        "language": "ka",
+        "text": "სექსი, რომელსაც იღებ, არ ღირს იმ სექსის, რასაც იღებ."
+      },
+      {
+        "language": "fi",
+        "text": "Saamasi seksi ei ole saamasi seksin arvoista."
+      },
+      {
+        "language": "zh-CN",
+        "text": "你所得到的性爱并不值得。"
+      },
+      {
+        "language": "eu",
+        "text": "Jaso zenuen sexuak ez zuen merezi."
+      },
+      {
+        "language": "mg",
+        "text": "Tsy mendrika izany ny firaisana ara-nofo azonao."
+      },
+      {
+        "language": "th",
+        "text": "เซ็กส์ที่คุณได้รับนั้นไม่คุ้มค่าเลย"
+      },
+      {
+        "language": "en",
+        "text": "The sex you received wasn't worth it."
+      }
+    ]
+  },
+  "attribution": {
+    "title": "Porto Covo January 2014-10a",
+    "artist": "Alvesgaspar",
+    "credit": "Own work",
+    "license_short_name": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Porto_Covo_January_2014-10a.jpg",
+    "share_alike": true,
+    "credit_line": "Porto Covo January 2014-10a · Alvesgaspar · CC BY-SA 3.0"
+  },
+  "render": {
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "quote_font_size": 57,
+    "quote_lines": 1,
+    "width": 1920,
+    "height": 1105
+  }
+}
