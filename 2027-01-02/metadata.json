@@ -1,0 +1,77 @@
+{
+  "generator": {
+    "name": "daily-proverb-overlay",
+    "version": "0.1.0"
+  },
+  "date": "2027-01-02",
+  "source": {
+    "file_title": "File:Cooper's hawk in Prospect Park (22513).jpg",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Cooper%27s_hawk_in_Prospect_Park_%2822513%29.jpg/1920px-Cooper%27s_hawk_in_Prospect_Park_%2822513%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "reported_width": 1600,
+    "reported_height": 2213,
+    "mime": "image/jpeg"
+  },
+  "quote": {
+    "text": "Things that don't kill you will make you stronger.",
+    "author": null,
+    "source": "https://en.wiktionary.org/wiki/what_doesn%27t_kill_you_makes_you_stronger",
+    "provider": "wiktionary",
+    "is_placeholder": false,
+    "original_text": "What doesn't kill you makes you stronger",
+    "translations": [
+      {
+        "language": "ja",
+        "text": "逆境はあなたを強くするだけ"
+      },
+      {
+        "language": "sw",
+        "text": "Kisichokuua kinakufanya uwe na nguvu zaidi"
+      },
+      {
+        "language": "ka",
+        "text": "რაც არ გკლავს, გაძლიერებს."
+      },
+      {
+        "language": "fi",
+        "text": "Se mikä ei tapa, tekee sinusta vahvemman."
+      },
+      {
+        "language": "zh-CN",
+        "text": "那些杀不死你的，只会让你更强大。"
+      },
+      {
+        "language": "eu",
+        "text": "Hiltzen ez zaituenak indartsuago egiten zaitu."
+      },
+      {
+        "language": "mg",
+        "text": "Izay tsy mahafaty anao no mampatanjaka anao."
+      },
+      {
+        "language": "th",
+        "text": "สิ่งที่ไม่ฆ่าคุณจะทำให้คุณแข็งแกร่งขึ้น"
+      },
+      {
+        "language": "en",
+        "text": "Things that don't kill you will make you stronger."
+      }
+    ]
+  },
+  "attribution": {
+    "title": "Cooper's hawk in Prospect Park (22513)",
+    "artist": "Rhododendrites",
+    "credit": "Own work",
+    "license_short_name": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "file_page_url": "https://commons.wikimedia.org/wiki/File:Cooper%27s_hawk_in_Prospect_Park_(22513).jpg",
+    "share_alike": true,
+    "credit_line": "Cooper's hawk in Prospect Park (22513) · Rhododendrites · CC BY-SA 4.0"
+  },
+  "render": {
+    "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "quote_font_size": 138,
+    "quote_lines": 3,
+    "width": 1920,
+    "height": 2655
+  }
+}
